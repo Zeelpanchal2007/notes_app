@@ -1,0 +1,28 @@
+# Environments
+.env
+.env.*
+!.env.example
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# If you really want to ignore the src folder, uncomment the next line, 
+# but BE CAREFUL as this will prevent your actual source code from being pushed to GitHub!
+# src/
